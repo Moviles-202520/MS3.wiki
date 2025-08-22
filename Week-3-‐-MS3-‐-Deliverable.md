@@ -26,5 +26,7 @@
 
 
 # Personas: 
+<img width="1521" height="1636" alt="Persona 1 drawio" src="https://github.com/user-attachments/assets/d0e56511-5374-45cc-8954-fbd9789c344a" />
+
 
 # Description of the solution for the problem:
