@@ -5,7 +5,8 @@
 # Empathy Maps:
 
 ## 1. Jose Botello: 
-[Empathy map.pdf](https://github.com/user-attachments/files/21937623/Empathy.map.pdf)
+
+<img width="608" height="732" alt="Empathy map JB" src="https://github.com/user-attachments/assets/a5e5875a-3a71-46d3-b6c8-538cf6587a2b" />
 
 
 
