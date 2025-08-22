@@ -20,6 +20,7 @@
 ## 4. Samuel Ramirez:
 
 ## 5. Thomas Bonnett:
+![WhatsApp Image 2025-08-22 at 3 31 04 PM](https://github.com/user-attachments/assets/bb8ef19d-e1eb-48d5-811c-521cf17a86f6)
 
 
 # Personas: 
