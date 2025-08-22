@@ -5,6 +5,9 @@
 # Empathy Maps:
 
 ## 1. Jose Botello: 
+[Empathy map.pdf](https://github.com/user-attachments/files/21937623/Empathy.map.pdf)
+
+
 
 ## 2. Milton Mesa:
 
