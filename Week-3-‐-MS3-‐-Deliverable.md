@@ -11,6 +11,8 @@
 
 
 ## 2. Milton Mesa:
+<img width="3128" height="4360" alt="Empathy map MS3_2025-08-22_22-42-24" src="https://github.com/user-attachments/assets/a11cb40e-79a5-4d6d-95e8-194a369849ea" />
+
 
 ## 3. Felipe Jaimes:
 <img width="697" height="807" alt="Empathy map F" src="https://github.com/user-attachments/assets/8a43fb4b-4a85-4959-a43d-fa99a5ff29fa" />
