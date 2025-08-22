@@ -13,6 +13,9 @@
 ## 2. Milton Mesa:
 
 ## 3. Felipe Jaimes:
+<img width="697" height="807" alt="Empathy map F" src="https://github.com/user-attachments/assets/8a43fb4b-4a85-4959-a43d-fa99a5ff29fa" />
+
+
 
 ## 4. Samuel Ramirez:
 
