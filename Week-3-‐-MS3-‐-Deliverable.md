@@ -21,6 +21,8 @@
 
 ## 4. Samuel Ramirez:
 
+<img width="615" height="835" alt="Screenshot 2025-08-22 203553" src="https://github.com/user-attachments/assets/94b1d6ce-036a-47a9-8d13-6facbddd16e9" />
+
 ## 5. Thomas Bonnett:
 ![WhatsApp Image 2025-08-22 at 3 31 04 PM](https://github.com/user-attachments/assets/bb8ef19d-e1eb-48d5-811c-521cf17a86f6)
 
