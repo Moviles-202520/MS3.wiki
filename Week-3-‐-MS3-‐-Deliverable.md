@@ -30,3 +30,7 @@
 
 
 # Description of the solution for the problem:
+
+Keeping in mind that the problem we are facing is the misinformation and the difficulty that users face in staying updated on global problems, we came up with the development of an interactive app with a forum/blog style as its core feature. This solution provides a space where users can publish, share, and discuss content collectively, promoting a community that seeks to be informed.
+The app would be complemented by a notification system designed to deliver updates, tips, and good practices to help users distinguish reliable information from emotionally manipulative or misleading articles. The user will not only receive relevant information but also build habits of critical evaluation and own criteria.
+Also, the solution envisions the integration of machine learning tools capable of detecting potentially fake or misleading texts and images. This would provide an extra layer of credibility and trust within the platform. Finally, we would like to include an integration with social media platforms, enabling users to engage with external content in a safer and less emotion-driven environment.
