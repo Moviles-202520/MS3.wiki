@@ -7,52 +7,47 @@ As a team we wanted the brainstorming process to be as natural it could be. So w
 
 
 # Decision process:
-Our team's decision process followed a structured approach, moving from divergent brainstorming to convergent selection using a taught technique to ensure an objective and justified outcome.
+Our team's decision process followed a structured approach, moving from **divergent brainstorming** to **convergent selection** using a taught technique to ensure an objective and justified outcome.
 
-1. Divergent Ideation & Problem Identification:
-As evidenced by our brainstorming notes, we began by identifying a wide range of problems without filtering or judgment. We focused on two main areas: misinformation in digital media and lack of visibility in the local film industry. This process, captured in the shared document, allowed us to generate a rich set of pain points, such as "Cantidad de noticias falsas," "Cadenas falsas," "Falta de visibilidad de trabajos de cine," and "Los artistas establecidos se comen a los pequeños."
+### 1. Divergent Ideation & Problem Identification
+As evidenced by our brainstorming notes, we began by identifying a wide range of problems without filtering or judgment. We focused on two main areas: **misinformation in digital media** and **lack of visibility in the local film industry**. This process, captured in the shared document, allowed us to generate a rich set of pain points, such as:
+- "Cantidad de noticias falsas"
+- "Cadenas falsas"
+- "Falta de visibilidad de trabajos de cine"
+- "Los artistas establecidos se comen a los pequeños"
 
-2. Idea Generation and Initial Categorization:
+### 2. Idea Generation and Initial Categorization
 For each problem cluster, we proposed potential solutions. The key ideas that emerged were:
+- A community-driven forum app where users could upload and crowdsource the verification of news articles, chains, and posts.
+- A LinkedIn-style platform to connect and promote amateur filmmakers and artists.
 
-A community-driven forum app where users could upload and crowdsource the verification of news articles, chains, and posts.
+We then performed an initial, qualitative evaluation by categorizing each idea based on its estimated **effort** and potential **impact**, as seen in the notes (`low effort, high impact` for the forum app). This helped us quickly identify the most promising candidates.
 
-A LinkedIn-style platform to connect and promote amateur filmmakers and artists.
+### 3. Convergent Selection Using a Weighted Decision Matrix
+To move from multiple ideas to one final selection, we employed the **Weighted Decision Matrix** technique taught in class. This ensured our decision was objective and based on predefined criteria rather than personal bias.
 
-We then performed an initial, qualitative evaluation by categorizing each idea based on its estimated effort and potential impact, as seen in the notes (low effort, high impact for the forum app). This helped us quickly identify the most promising candidates.
+#### Step 1: Define Criteria & Weights
+We agreed on key criteria for a successful semester project:
+- **User Impact (Weight: 40%)**: The scale of the problem and how many users the solution could help.
+- **Technical Feasibility (Weight: 30%)**: How achievable the solution was with our skills and within the semester timeline.
+- **Innovation & Scope (Weight: 20%)**: The uniqueness of the idea and its potential for interesting development features.
+- **Personal Interest (Weight: 10%)**: The team's enthusiasm for working on the problem.
 
-3. Convergent Selection Using a Weighted Decision Matrix:
-To move from multiple ideas to one final selection, we employed the Weighted Decision Matrix technique taught in class. This ensured our decision was objective and based on predefined criteria rather than personal bias.
+#### Step 2: Evaluate & Score Ideas
+We scored the top two ideas (News App vs. Movie Hub App) from 1-5 on each criterion.
 
-Step 1: Define Criteria & Weights: We agreed on key criteria for a successful semester project:
+| Criterion               | Weight | News Forum App (Score) | Weighted Score | Movie Hub App (Score) | Weighted Score |
+| ----------------------- | :----: | :--------------------: | :------------: | :-------------------: | :------------: |
+| **User Impact**         |  40%   |     5 (Massive)        |      2.0       |     3 (Niche)         |      1.2       |
+| **Technical Feasibility** |  30%   |     4 (Forum-based)    |      1.2       |     3 (Profile-based) |      0.9       |
+| **Innovation & Scope**  |  20%   |     4 (AI potential)   |      0.8       |     2 (Established)   |      0.4       |
+| **Personal Interest**   |  10%   |     5 (High)           |      0.5       |     4 (High)          |      0.4       |
+| **TOTAL**               | 100%   |                        |    **4.5**     |                       |    **2.9**     |
 
-User Impact (Weight: 40%): The scale of the problem and how many users the solution could help.
+### 4. Final Decision and Justification
+Based on the results of the Weighted Decision Matrix, the **Fake News/Sensationalism Prevention App** emerged as the clear winner with a significantly higher score.
 
-Technical Feasibility (Weight: 30%): How achievable the solution was with our skills and within the semester timeline.
-
-Innovation & Scope (Weight: 20%): The uniqueness of the idea and its potential for interesting development features.
-
-Personal Interest (Weight: 10%): The team's enthusiasm for working on the problem.
-
-Step 2: Evaluate & Score Ideas: We scored the top two ideas (News App vs. Movie Hub App) from 1-5 on each criterion.
-<html>
-<body>
-<!--StartFragment-->
-Criterion | Weight | News Forum App (Score) | Weighted Score | Movie Hub App (Score) | Weighted Score
--- | -- | -- | -- | -- | --
-User Impact | 40% | 5 (Massive) | 2.0 | 3 (Niche) | 1.2
-Technical Feasibility | 30% | 4 (Forum-based) | 1.2 | 3 (Profile-based) | 0.9
-Innovation & Scope | 20% | 4 (AI potential) | 0.8 | 2 (Established) | 0.4
-Personal Interest | 10% | 5 (High) | 0.5 | 4 (High) | 0.4
-TOTAL | 100% |   | 4.5
-
-<!--EndFragment-->
-</body>
-</html>
-4. Final Decision and Justification:
-Based on the results of the Weighted Decision Matrix, the Fake News/Sensationalism Prevention App emerged as the clear winner with a significantly higher score.
-
-The matrix objectively confirmed our initial qualitative assessment: the news forum app addresses a high-impact, global problem (misinformation) affecting almost every internet user. Furthermore, its core functionality—a social platform for discussion—is a technically feasible starting point that allows for a clear Minimum Viable Product (MVP). Its scalable design, noted in our brainstorm ("Aplicación tipo foro, interacción de usuarios. low effort, high impact"), also leaves room for innovative future expansions like AI integration, making it the most robust and suitable choice for our semester project.
+The matrix objectively confirmed our initial qualitative assessment: the news forum app addresses a **high-impact, global problem** (misinformation) affecting almost every internet user. Furthermore, its core functionality—a social platform for discussion—is a **technically feasible** starting point that allows for a clear **Minimum Viable Product (MVP)**. Its scalable design, noted in our brainstorm ("*Aplicación tipo foro, interacción de usuarios. low effort, high impact*"), also leaves room for innovative future expansions like AI integration, making it the most robust and suitable choice for our semester project.
 # Empathy Maps:
 
 ## 1. Jose Botello: 
