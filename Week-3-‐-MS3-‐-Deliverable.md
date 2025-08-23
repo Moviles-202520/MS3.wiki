@@ -2,7 +2,8 @@
 As a team we wanted the brainstorming process to be as natural it could be. So we gathered together and before coming with ideas to solve the problem (the solution) we started stating what problems did we encounter with the related topic at hand. For example, the first topic was news and articles. The idea was to fire the most amount of problems we could find in the shortest time, so we could not stop at writing in detail the problem. For that we wrote some quick (and kind of unorganized) notes. After we were done with the problem brainstorming, then we proposed the ideas or solution for those problems. Going back to our news problems, one of the solutions was to implement an app in which users could upload news and other users could comment their thoughts about those news. Finally we categorized those solutions into three categories with two nouns, effort and impact. Going back to the news example, the idea presented was categorized as low effort and high impact. Evidence of this process is attached below with a screenshot of the quick notes taken in the moment that the problems and the ideas fluxed. 
 
  
-<img width="1118" height="800" alt="Screenshot 2025-08-22 210029" src="https://github.com/user-attachments/assets/088eb213-783b-404a-baeb-abd14a30216a" />
+<img width="1160" height="991" alt="Screenshot 2025-08-22 210143" src="https://github.com/user-attachments/assets/a8b78fe6-90c4-4b7f-8309-16a8cfd4c7aa" />
+
 
 
 # Decision process:
